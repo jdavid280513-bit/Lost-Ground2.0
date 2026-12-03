@@ -68,3 +68,5 @@ H.setStatus=function(s){if(!H._lvl)return;['salud','hambre','sed'].forEach(k=>{i
 /* leer-y-limpiar el giro acumulado de cámara dentro del bucle del juego */
 H.consumeLook=function(){const i=H.input,r=[i.lookDX,i.lookDY];i.lookDX=i.lookDY=0;return r};
 window.LostGroundHUD=H})();
+/* Lost Ground 2.0: carga la colisión del cobertizo (refugio-colision.js) */
+(function(){var s=document.createElement('script');s.src='refugio-colision.js';document.head.appendChild(s)})();
